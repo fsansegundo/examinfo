@@ -1,5 +1,5 @@
 ---
-title: "Examen de Cálculo, GITI + GITT, ICAI."
+title: "Examen de Cálculo, GIB, ICAI."
 output:
   slidy_presentation: 
     includes:
@@ -9,7 +9,7 @@ output:
     includes:
       in_header: startTime.html
     self-contained: yes
-date: 'Lunes 4 de Mayo de 2026, 11:30-14:30'
+date: 'Miércoles 9 de Diciembre de 2026, 11:30-14:30'
 ---
 
 ```{r setup, include=FALSE}
@@ -18,7 +18,7 @@ knitr::opts_chunk$set(echo = FALSE)
 
 ---
 
-### Examen de Cálculo, GITI + GITT, ICAI  (2026-05-04, 11:30).
+### Examen de Cálculo, GIB, ICAI  (2026-12-09, 11:30).
 
 <h1><div id="txt1"></div></h1>
 
@@ -34,13 +34,13 @@ knitr::opts_chunk$set(echo = FALSE)
 
 ---
 
-### Examen de Cálculo, GITI + GITT, ICAI  (2026-05-04, 11:30).
+### Examen de Cálculo, GIB, ICAI  (2026-12-09, 11:30).
 
 <h1>Instrucciones para el examen.</h1>
 
-<div style="font-weight:600;color:red;font-size:150%">
-Ejercicio 5b del final debe decir: $y = 2 \operatorname{sen}^3 t$ (al cubo, no a la quinta)
-</div>
+<!-- <div style="font-weight:600;color:red;font-size:150%"> -->
+<!-- Ejercicio 5b del final debe decir: $y = 2 \operatorname{sen}^3 t$ (al cubo, no a la quinta) -->
+<!-- </div> -->
 
 
 <h1><div id="txt2"></div></h1>
@@ -52,28 +52,3 @@ Ejercicio 5b del final debe decir: $y = 2 \operatorname{sen}^3 t$ (al cubo, no a
  + No se puede abandonar el aula durante el examen. 
  
  
-
----
-
-### Examen de Cálculo, GITI + GITT, ICAI  (2026-05-04, 11:30).
- 
-<h1> Instrucciones de entrega del examen.</h1>
-
-<h1><div id="txt3"></div></h1>
-
- + Una vez finalizado el examen dispondrás de 10 minutos para  <span style = "color:red"> **escanear con el móvil en un único documento pdf: la portada con tu nombre y el desarrollo del examen ordenado.**</span> 
- + <span style = "color:red">**No hace falta escanear la Hoja Resumen ni el dorso de los enunciados.**</span>
- + **Nombre del documento escaneado para subir a Moodle:** <span style = "color:red">**Apellido1_Apellido2_Nombre.pdf**</span>
- + Debes subir el examen escaneado a la <span style = "color:red">**tarea de Moodle correspondiente**</span>
-    + **Entrega EXAMEN FINAL de Cálculo - 4 de mayo de 2026**  
-    + **Entrega 2º EXAMEN PARCIAL de Cálculo - 4 de mayo de 2026**  
-    (Busca *Entrega de exámenes y pruebas* en la columna de la izquierda).
- + Si tienes problemas para subir el documento escaneado a Moodle, envíalo por correo electrónico a tu profesor lo antes posible. 
- + Antes de abandonar el aula <span style = "color:red">**entrega la portada con tu nombre en el sitio indicado y el examen en papel**</span> al profesor para graparlo **pero NO la Hoja Resumen**.
- 
- 
- 
-<!-- ##################################################################################################################### --> 
-<!-- ##################################################################################################################### --> 
-<!-- ##################################################################################################################### --> 
-
