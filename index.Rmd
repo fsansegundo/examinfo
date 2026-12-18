@@ -61,6 +61,8 @@ knitr::opts_chunk$set(echo = FALSE)
 
 ### Examen de Ecuaciones Diferenciales, GITI + GITT, ICAI  (2026-12-18, 08:00).
 
+<h1><div id="txt2"></div></h1>
+
 <h1>Instrucciones de entrega.</h1> 
  
  **¿Qué debes entregar?** 
