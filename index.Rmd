@@ -9,7 +9,7 @@ output:
     includes:
       in_header: startTime.html
     self-contained: yes
-date: 'Viernes 18 de Diciembre de 2026, 08:00-11:30'
+date: 'Viernes 18 de Diciembre de 2026, 08:00-11:00'
 ---
 
 ```{r setup, include=FALSE}
@@ -47,7 +47,7 @@ knitr::opts_chunk$set(echo = FALSE)
 <h1><div id="txt2"></div></h1>
 
  + Todos los dispositivos electrónicos deben estar apagados y guardados. 
- + El examen tendrá una duración de **3 horas (hasta las 11:30)**.
+ + El examen tendrá una duración de **3 horas (hasta las 11:00)**.
  + No se puede utilizar calculadora.
  + El examen debe hacerse con bolígrafo.
  + No se puede abandonar el aula durante el examen. 
