@@ -44,6 +44,10 @@ knitr::opts_chunk$set(echo = FALSE)
 
 <h1 style="color:red">En el Ejercicio 5 puedes asumir que los autovalores son no negativos.</h1>
 
+<h1 style="color:red">PROBLEMA NUEVO -> FOLIO NUEVO</h1>
+
+<h1 style="color:red">NÚMERO DE PROBLEMA ARRIBA DERECHA</h1>
+
 <h1><div id="txt2"></div></h1>
 
  + Todos los dispositivos electrónicos deben estar apagados y guardados. 
