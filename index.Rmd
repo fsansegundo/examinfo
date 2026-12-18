@@ -1,5 +1,5 @@
 ---
-title: "Examen de Cálculo, GIB, ICAI."
+title: "Examen de Ecuaciones Diferenciales, GITI + GITT."
 output:
   slidy_presentation: 
     includes:
@@ -9,7 +9,7 @@ output:
     includes:
       in_header: startTime.html
     self-contained: yes
-date: 'Miércoles 9 de Diciembre de 2026, 11:30-14:30'
+date: 'Viernes 18 de Diciembre de 2026, 08:00-11:30'
 ---
 
 ```{r setup, include=FALSE}
@@ -18,7 +18,7 @@ knitr::opts_chunk$set(echo = FALSE)
 
 ---
 
-### Examen de Cálculo, GIB, ICAI  (2026-12-09, 11:30).
+### Examen de Ecuaciones Diferenciales, GITI + GITT, ICAI  (2026-12-18, 08:00).
 
 <h1><div id="txt1"></div></h1>
 
@@ -34,7 +34,7 @@ knitr::opts_chunk$set(echo = FALSE)
 
 ---
 
-### Examen de Cálculo, GIB, ICAI  (2026-12-09, 11:30).
+### Examen de Ecuaciones Diferenciales, GITI + GITT, ICAI  (2026-12-18, 08:00).
 
 <h1>Instrucciones para el examen.</h1>
 
@@ -42,11 +42,12 @@ knitr::opts_chunk$set(echo = FALSE)
 <!-- Ejercicio 5b del final debe decir: $y = 2 \operatorname{sen}^3 t$ (al cubo, no a la quinta) -->
 <!-- </div> -->
 
+<h1 style="color:red">En el Ejercicio 5 puedes asumir que los autovalores son no negativos.</h1>
 
 <h1><div id="txt2"></div></h1>
 
  + Todos los dispositivos electrónicos deben estar apagados y guardados. 
- + El examen tendrá una duración de **3 horas (hasta las 14:30)**.
+ + El examen tendrá una duración de **3 horas (hasta las 11:30)**.
  + No se puede utilizar calculadora.
  + El examen debe hacerse con bolígrafo.
  + No se puede abandonar el aula durante el examen. 
