@@ -42,6 +42,8 @@ knitr::opts_chunk$set(echo = FALSE)
 <!-- Ejercicio 5b del final debe decir: $y = 2 \operatorname{sen}^3 t$ (al cubo, no a la quinta) -->
 <!-- </div> -->
 
+<h1 style="color:red">Ejercicio 3, la segunda rama es $0$ si $t\ge 1$</h1>
+
 <h1 style="color:red">En el Ejercicio 5 puedes asumir que los autovalores son no negativos.</h1>
 
 <h1 style="color:red">PROBLEMA NUEVO -> FOLIO NUEVO</h1>
